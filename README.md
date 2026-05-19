@@ -1,6 +1,10 @@
 <h1 align="center">Juan Veronez</h1>
 
 <p align="center">
+  <img src="assets/cover.png" alt="Capa visual do portfólio Full Stack e IA aplicada" width="100%" />
+</p>
+
+<p align="center">
   Desenvolvedor Full Stack | Angular, React, TypeScript, .NET/C# | IA aplicada ao desenvolvimento
 </p>
 
